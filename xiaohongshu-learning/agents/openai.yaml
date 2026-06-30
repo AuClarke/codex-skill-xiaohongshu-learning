@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书学习"
+  short_description: "Study XHS posts videos comments into actionable workflows"
+  default_prompt: "Use $xiaohongshu-learning to study this Xiaohongshu post or video and summarize actionable workflow lessons."
