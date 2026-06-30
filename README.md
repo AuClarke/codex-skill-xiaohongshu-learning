@@ -28,13 +28,22 @@
 
 ```bash
 git clone https://github.com/AuClarke/codex-skill-xiaohongshu-learning.git
-ln -s "$PWD/codex-skill-xiaohongshu-learning/xiaohongshu-learning" ~/.codex/skills/xiaohongshu-learning
+cd codex-skill-xiaohongshu-learning
+mkdir -p ~/.codex/skills
+ln -s "$PWD/xiaohongshu-learning" ~/.codex/skills/xiaohongshu-learning
 ```
 
 如果你已经在仓库目录内：
 
 ```bash
+mkdir -p ~/.codex/skills
 ln -s "$PWD/xiaohongshu-learning" ~/.codex/skills/xiaohongshu-learning
+```
+
+## 卸载
+
+```bash
+rm ~/.codex/skills/xiaohongshu-learning
 ```
 
 ## 如何触发
